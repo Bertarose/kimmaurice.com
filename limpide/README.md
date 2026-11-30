@@ -4,7 +4,7 @@ Limpide est une application web qui explique en langage clair les rapports d’i
 
 - **Adresse prévue :** https://kimmaurice.com/limpide/
 - **Étude de cas :** https://kimmaurice.com/limpide/a-propos.html
-- **Version :** 2.0 (démonstration)
+- **Version :** 2.0.1 (démonstration)
 
 > Projet de démonstration. Ce n’est pas un dispositif médical, et ses formulations n’ont pas encore été validées par des professionnels de la santé. Les six rapports d’exemple sont entièrement fictifs.
 
@@ -56,6 +56,7 @@ limpide/
 ├── sw.js                   Mode hors ligne (copie des fichiers de l’application seulement)
 ├── css/limpide.css         Styles : jetons, clair/sombre, mobile d’abord, impression
 ├── img/                    Icônes et image de partage
+├── tests/negation.test.cjs Tests de la négation (Node, sans dépendance)
 └── js/
     ├── preferences.js      Thème, taille et langue, appliqués avant l’affichage
     ├── exemples.js         Les six rapports fictifs
@@ -79,6 +80,15 @@ python3 -m http.server 8000
 ```
 
 Pour forcer une langue : `?lang=fr` ou `?lang=en` à la fin de l’adresse.
+
+## Tests
+
+```bash
+# depuis la racine du dépôt kimmaurice.com
+node limpide/tests/negation.test.cjs
+```
+
+Ils vérifient qu’une négation (« absence de », « pas de », « aucun »…) ne vise que la constatation qui la suit, et qu’elle s’arrête aux mots de contraste (« mais », « cependant », « toutefois », « par contre », « alors que », « en revanche ») : dans « Absence de fracture mais nodule pulmonaire solide de 5 mm », le nodule est expliqué et seule la fracture est dite absente. Ils revérifient aussi les rapports fictifs du thorax, du genou et de la mammographie. À relancer après chaque changement de `moteur.js`, `regles.js` ou `glossaire.js`.
 
 ## Ajouter un terme ou une règle
 
