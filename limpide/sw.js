@@ -2,7 +2,7 @@
    Garde une copie des fichiers de l’application pour qu’elle fonctionne
    sans connexion. Il ne voit jamais le contenu des rapports : ceux-ci
    ne quittent pas la page. Changer VERSION à chaque mise en ligne. */
-const VERSION = 'limpide-2.0.0';
+const VERSION = 'limpide-2.0.1';
 const FICHIERS = [
   './', './index.html', './a-propos.html', './manifest.webmanifest',
   './css/limpide.css',

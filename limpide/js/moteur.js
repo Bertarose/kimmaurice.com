@@ -62,10 +62,25 @@ window.Limpide = window.Limpide || {};
 
   // Le mot à cette position est-il nié? (« sans », « aucun », « absence de », « ni », « pas de »)
   const NEGATION = /(?:^|[^a-z])(sans|ni|aucune?s?|absence de?|pas de?|non visualisee?s?|exclue?s?|ou)(?![a-z])/;
+  // Une négation ne vise que la constatation qui la suit. Elle s’arrête :
+  // - à la ponctuation (, ; : . ! ?);
+  // - aux mots de contraste ou d’exception (« Absence de fracture MAIS nodule de 5 mm » :
+  //   le nodule est bien décrit);
+  // - aux tournures qui annoncent une constatation (« on note », « présence de »);
+  // - à « et » quand il ne prolonge pas la liste niée (« et de », « et d’ » la prolongent).
+  const FIN_NEGATION = new RegExp([
+    '[,;:.!?]',
+    '(?<![a-z])(?:mais|cependant|toutefois|par contre|alors que|en revanche|neanmoins|pourtant)(?![a-z])',
+    '(?<![a-z])(?:sauf|hormis|exceptee?s?|a l\'exception|a part)(?![a-z])',
+    '(?<![a-z])(?:on (?:note|observe|retrouve|visualise|voit|objective)|il existe|presence d)',
+    '(?<![a-z])et (?!de |d\')'
+  ].join('|'), 'g');
   function estNie(norm, index) {
     const avant = norm.slice(0, index);
-    const coupe = Math.max(avant.lastIndexOf(','), avant.lastIndexOf(';'), avant.lastIndexOf(':'), avant.lastIndexOf('.'));
-    const segment = avant.slice(coupe + 1);
+    let coupe = 0, f;
+    FIN_NEGATION.lastIndex = 0;
+    while ((f = FIN_NEGATION.exec(avant))) coupe = f.index + f[0].length;
+    const segment = avant.slice(coupe);
     // « ou » ne nie que s’il suit une négation (« pas de X ou de Y »)
     const m = segment.match(new RegExp(NEGATION.source, 'g'));
     if (!m) return false;
@@ -221,9 +236,15 @@ window.Limpide = window.Limpide || {};
     let regle = false;
 
     L.REGLES.forEach(r => {
-      const m = r.re.exec(norm);
-      if (!m || !m[0].trim()) return;
-      if (!r.ignoreNegation && estNie(norm, m.index)) return;
+      // Première formulation non niée : « Pas de nodule calcifié mais nodule solide de 5 mm »
+      // explique le nodule solide.
+      const re = new RegExp(r.re.source, r.re.flags.replace('g', '') + 'g');
+      let m;
+      while ((m = re.exec(norm))) {
+        if (!m[0].trim()) { re.lastIndex = m.index + 1; continue; }
+        if (r.ignoreNegation || !estNie(norm, m.index)) break;
+      }
+      if (!m) return;
       const t = r.texte(m, T, { norm, original });
       r.couvre.forEach(id => couverts.add(id));
       if (t) { clauses.push({ type: 'regle', texte: t }); regle = true; }
@@ -244,8 +265,10 @@ window.Limpide = window.Limpide || {};
       }
     }
 
-    // Ce que le rapport dit ne PAS avoir vu
-    const nies = termes.filter(t => t.nie && !couverts.has(t.id));
+    // Ce que le rapport dit ne PAS avoir vu. Un mot collé à la constatation niée
+    // la précise (« pas de nodule pulmonaire solide ») : on ne le nomme pas à part.
+    const precise = (t, i) => i > 0 && termes[i - 1].nie && /^[\s-]*$/.test(norm.slice(termes[i - 1].fin, t.debut));
+    const nies = termes.filter((t, i) => t.nie && !couverts.has(t.id) && !precise(t, i));
     const positifs = termes.filter(t => !t.nie && !couverts.has(t.id));
     if (nies.length) {
       const items = [...new Set(nies.map(t => t.id))].map(id => {
