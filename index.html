@@ -559,6 +559,10 @@
     @media(max-width:680px){.portfolio-grid{grid-template-columns:1fr}.portfolio-copy{padding:1.25rem}}
 
     /* ─── EXPERTISE ─── */
+    .hero h1.h1-phrase{font-size:clamp(2.4rem,5.2vw,4.6rem);line-height:1.02;letter-spacing:-.035em;max-width:14ch}
+    #ce-que-je-fais .exp-grid{grid-template-columns:1fr}
+    @media(min-width:640px){#ce-que-je-fais .exp-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(min-width:1100px){#ce-que-je-fais .exp-grid{grid-template-columns:repeat(4,1fr)}}
     .ti-intro { max-width:52rem; margin:0 0 2.2rem; font-size:clamp(1.05rem,1.6vw,1.3rem); line-height:1.55; opacity:.92; }
     @media(min-width:900px){ #soutien-ti .exp-grid { grid-template-columns:repeat(3,1fr); } }
     .ti-intro strong { color:var(--green); font-weight:600; }
@@ -860,10 +864,8 @@
   <span class="nav-name">Kim Maurice</span>
   <div class="nav-right">
     <nav class="nav-links">
-      <a href="#axes" data-fr="Les 3 axes" data-en="Three strengths">Les 3 axes</a>
       <a href="#projets" data-fr="Projets" data-en="Projects">Projets</a>
-      <a href="#expertise"  data-fr="Expertises"  data-en="Expertise">Expertises</a>
-      <a href="#soutien-ti" data-fr="Soutien TI" data-en="IT support">Soutien TI</a>
+      <a href="#ce-que-je-fais" data-fr="Ce que je fais" data-en="What I do">Ce que je fais</a>
       <a href="#parcours"   data-fr="Parcours"    data-en="Experience">Parcours</a>
       <a href="#formation"  data-fr="Formation"   data-en="Education">Formation</a>
       <a href="#contact"   data-fr="Contact"     data-en="Contact">Contact</a>
@@ -887,30 +889,26 @@
     <p class="hero-eyebrow"
        data-fr="Coordonnatrice numérique · Chargée de projet numérique · Montréal"
        data-en="Digital Coordinator · Digital Project Manager · Montréal">Coordonnatrice numérique · Chargée de projet numérique · Montréal</p>
-    <h1 data-fr="<strong>Coordination.</strong><br>Technique.<br>Création." data-en="<strong>Coordination.</strong><br>Technology.<br>Creative work.">
-      <strong>Coordination.</strong><br>Technique.<br>Création.
+    <h1 class="h1-phrase" data-fr="Je coordonne des projets <strong>numériques et créatifs</strong>." data-en="I coordinate <strong>digital and creative</strong> projects.">
+      Je coordonne des projets <strong>numériques et créatifs</strong>.
     </h1>
     <p class="hero-desc"
-       data-fr="Technologue créative, coordonnatrice numérique et chargée de projet numérique. Après plus de 25 ans à toucher à tout — design, code, son, image, production — j’ai une vision d’ensemble des projets : je comprends autant la création que la technique. Autodidacte, je m’adapte vite, je développe moi-même mes outils (TypeScript, PWA, Google Apps Script, IA) et je peux mener plusieurs projets de front, de l’idée jusqu’à la livraison."
-       data-en="Creative technologist, digital coordinator and digital project manager. After 25+ years of working across everything — design, code, sound, image, production — I see projects as a whole: I understand creative work and technology alike. Self-taught, I learn fast, build my own tools (TypeScript, PWA, Google Apps Script, AI) and can run several projects at once, from idea to delivery.">
-      Technologue créative, coordonnatrice numérique et chargée de projet numérique. Après plus de 25 ans à toucher à tout — design, code, son, image, production — j’ai une vision d’ensemble des projets : je comprends autant la création que la technique. Autodidacte, je m’adapte vite, je développe moi-même mes outils (TypeScript, PWA, Google Apps Script, IA) et je peux mener plusieurs projets de front, de l’idée jusqu’à la livraison.
+       data-fr="Et je construis les outils qui les font avancer. Plus de 25 ans entre design, code, son, image et production : je comprends autant la création que la technique, et je fais le lien entre les deux."
+       data-en="And I build the tools that move them forward. 25+ years across design, code, sound, image and production: I understand creative work and technology alike, and I connect the two.">
+      Et je construis les outils qui les font avancer. Plus de 25 ans entre design, code, son, image et production : je comprends autant la création que la technique, et je fais le lien entre les deux.
     </p>
     <div class="hero-meta">
       <div class="hero-meta-row">
         <span class="hero-meta-dot"></span>
         <span data-fr="Ouverte à plusieurs rôles · ce que j’apporte à une équipe : la coordination numérique et la gestion de projet" data-en="Open to many roles · what I bring to a team: digital coordination and project management">Ouverte à plusieurs rôles · ce que j’apporte à une équipe : la coordination numérique et la gestion de projet</span>
       </div>
-      <div class="hero-meta-row">
-        <span class="hero-meta-dot"></span>
-        <span data-fr="Coordination numérique · Développement web · UX/UI · E-learning · Son &amp; AV · IA · Festivals" data-en="Digital coordination · Web development · UX/UI · E-learning · Sound &amp; AV · AI · Festivals">Coordination numérique · Développement web · UX/UI · E-learning · Son &amp; AV · IA · Festivals</span>
-      </div>
     </div>
     <div class="hero-cta">
-      <a href="CV_Kim_Maurice_2026.pdf" target="_blank" class="btn btn-primary">
+      <a href="#projets" class="btn btn-primary"
+         data-fr="↓ Voir les projets" data-en="↓ See the projects">↓ Voir les projets</a>
+      <a href="CV_Kim_Maurice_2026.pdf" target="_blank" class="btn btn-secondary">
         <span data-fr="⬇ Télécharger le CV" data-en="⬇ Download CV">⬇ Télécharger le CV</span>
       </a>
-      <a href="#projets" class="btn btn-secondary"
-         data-fr="↓ Découvrir les projets" data-en="↓ Explore projects">↓ Découvrir les projets</a>
     </div>
     <button type="button" class="btn-tv" data-salle>
       <span class="btn-tv-led" aria-hidden="true"></span>
@@ -926,8 +924,6 @@
   </div>
 </div>
 
-<!-- HORS CHAMP : MISE EN AVANT -->
-
 <!-- REPÈRES -->
 <div class="statsbar">
   <div class="stat"><div class="stat-num">25+</div><div class="stat-label" data-fr="Ans en multimédia" data-en="Years in multimedia">Ans en multimédia</div></div>
@@ -936,234 +932,91 @@
   <div class="stat"><div class="stat-num">01</div><div class="stat-label" data-fr="Coordination + technologie" data-en="Coordination + technology">Coordination + technologie</div></div>
 </div>
 
-<!-- TROIS AXES COMPLÉMENTAIRES -->
-<section id="axes">
+<!-- PROJETS / ÉTUDES DE CAS -->
+<section id="projets">
   <div class="s-header reveal">
-    <h2 class="s-title" data-fr="Trois forces. Une seule approche." data-en="Three strengths. One integrated approach.">Trois forces. Une seule approche.</h2>
-    <span class="s-count" data-fr="Profil hybride" data-en="Hybrid profile">Profil hybride</span>
+    <h2 class="s-title" data-fr="Des projets, trois expertises" data-en="Projects across three strengths">Des projets, trois expertises</h2>
+    <span class="s-count" data-fr="Production · création · technologie" data-en="Production · creativity · technology">Production · création · technologie</span>
   </div>
-  <p class="pillars-intro"
-     data-fr="Je ne choisis pas entre coordination, technique et création : je sais les faire travailler ensemble. Cette polyvalence me permet de comprendre les besoins artistiques, d’anticiper les contraintes de production et de contribuer concrètement à la réalisation."
-     data-en="I don't choose between coordination, technology and creative work: I bring them together. This range lets me understand artistic needs, anticipate production constraints and contribute hands-on to delivery.">
-    Je ne choisis pas entre coordination, technique et création : je sais les faire travailler ensemble. Cette polyvalence me permet de comprendre les besoins artistiques, d’anticiper les contraintes de production et de contribuer concrètement à la réalisation.
-  </p>
-  <div class="pillars-grid">
-    <article class="pillar reveal">
-      <span class="pillar-index">01 / PRODUCTION</span>
-      <h3 data-fr="Coordination de projets, d’événements &amp; de festivals" data-en="Project, event &amp; festival coordination">Coordination de projets, d’événements &amp; de festivals</h3>
-      <p data-fr="Faire avancer les opérations avec méthode, clarté et une vision d’ensemble, du calendrier au terrain." data-en="Move operations forward with structure, clarity and a big-picture view—from schedules to on-site delivery.">Faire avancer les opérations avec méthode, clarté et une vision d’ensemble, du calendrier au terrain.</p>
+  <p class="portfolio-intro" data-fr="Une sélection de projets qui montre ma façon de travailler : comprendre les besoins, organiser les personnes et les moyens, résoudre les enjeux techniques et livrer des expériences utiles et sensibles." data-en="A selection showing how I work: understand the brief, coordinate people and resources, solve technical challenges and deliver useful, thoughtful experiences.">Une sélection de projets qui montre ma façon de travailler : comprendre les besoins, organiser les personnes et les moyens, résoudre les enjeux techniques et livrer des expériences utiles et sensibles.</p>
+  <div class="portfolio-grid">
+    <article class="portfolio-card reveal">
+      <div class="portfolio-visual"><img src="img/mapp-webapp.jpg" alt="MAPP_X : la web app officielle du festival sur téléphone" loading="lazy"></div>
+      <div class="portfolio-copy"><span class="portfolio-type">Coordination numérique &amp; production de festival</span><h3>MAPP_MTL — festival international de projection mapping</h3><p data-fr="Coordination du minutage et des échéanciers de montage, diffusion et démontage; liens avec artistes, fournisseurs, contractuels et bénévoles. Contribution aux visites de terrain, plans électriques et démarches de permis. Développement d’outils numériques pour les horaires, disponibilités, présences et équipements, ainsi que de la page de dépôt vidéo de MINUTE_MAPP 2026." data-en="Coordinated run-of-show and build, presentation and strike schedules; worked with artists, vendors, contractors and volunteers. Supported site visits, electrical plans and permit processes. Built digital tools for schedules, availability, volunteer attendance and equipment, plus the MINUTE_MAPP 2026 video submission page.">Coordination du minutage et des échéanciers de montage, diffusion et démontage; liens avec artistes, fournisseurs, contractuels et bénévoles. Contribution aux visites de terrain, plans électriques et démarches de permis. Développement d’outils numériques pour les horaires, disponibilités, présences et équipements, ainsi que de la page de dépôt vidéo de MINUTE_MAPP 2026.</p><div class="portfolio-tags"><span>Production</span><span>Artistes &amp; équipes</span><span>Web app</span><span>TypeScript</span><span>Google Apps Script</span></div></div>
+    </article>
+    <article class="portfolio-card reveal">
+      <div class="portfolio-visual carousel" role="group" aria-label="Web apps des festivals ASIASIE, YATAI MTL et POCHA MTL"><div class="carousel-track" tabindex="0"><img src="img/apps/pocha-mtl-webapp.webp" alt="POCHA MTL : la web app du festival sur téléphone, programmation complète, favoris et alertes" loading="lazy" draggable="false"><img src="img/apps/yatai-mtl-webapp.webp" alt="YATAI MTL : la web app du festival, programmation, favoris, infos et carte du site" loading="lazy" draggable="false"><img src="img/apps/festival-asiasie-webapp.webp" alt="Festival ASIASIE : la web app de la programmation officielle avec compte à rebours" loading="lazy" draggable="false"></div><button type="button" class="carousel-btn prev">‹</button><button type="button" class="carousel-btn next">›</button><div class="carousel-dots"></div><span class="carousel-count"></span></div>
+      <div class="portfolio-copy"><span class="portfolio-type">Coordination de production, numérique, son &amp; AV</span><h3>ASIASIE — YATAI MTL, POCHA MTL et Semaine du Japon</h3><p data-fr="Coordination du minutage en soutien à la direction de production et responsabilité du son et de l’audiovisuel sur site : équipement, installation et soutien aux artistes. Mise en place des points de vente avec iPads, Square et Wi-Fi, puis suivi des ventes des bars et de la cantine. Conception et développement des web apps des festivals (Festival ASIASIE, YATAI MTL, POCHA MTL) : programmation complète, favoris et alertes, infos et carte du site, ainsi que d’outils numériques internes." data-en="Coordinated event timing in support of production management and led on-site sound and audiovisual operations, including equipment, setup and artist support. Set up point-of-sale systems using iPads, Square and Wi-Fi, and tracked bar and canteen sales. Designed and built the festival web apps (Festival ASIASIE, YATAI MTL, POCHA MTL): full program, favourites and alerts, info and site map, plus internal digital tools.">Coordination du minutage en soutien à la direction de production et responsabilité du son et de l’audiovisuel sur site : équipement, installation et soutien aux artistes. Mise en place des points de vente avec iPads, Square et Wi-Fi, puis suivi des ventes des bars et de la cantine. Conception et développement des web apps des festivals (Festival ASIASIE, YATAI MTL, POCHA MTL) : programmation complète, favoris et alertes, infos et carte du site, ainsi que d’outils numériques internes.</p><div class="portfolio-tags"><span>Son &amp; AV</span><span>Logistique</span><span>Square</span><span>Wi-Fi</span><span>Applications web</span></div></div>
+    </article>
+    <article class="portfolio-card reveal">
+      <div class="portfolio-visual"><img src="img/horschamp-app.webp" alt="Hors Champ — interface de l’app : séquenceur, contextes musicaux et rack d’effets" loading="lazy"></div>
+      <div class="portfolio-copy"><span class="portfolio-type">Recherche artistique &amp; prototypage</span><h3>Hors Champ — instrument musical augmenté par l’IA</h3><p data-fr="Projet personnel, maintenant en bêta publique : un environnement de création musicale en temps réel où l’IA accompagne le jeu instrumental plutôt que de le remplacer. Synthés, claviers, machines vintage et contrôleurs MIDI dialoguent en direct avec la génération sonore par IA, les boîtes à rythmes, le looper et les visuels Hydra." data-en="Personal project, now in public beta: a real-time music environment where AI accompanies live instrumental performance rather than replacing it. Synths, keyboards, vintage machines and MIDI controllers interact live with AI sound generation, drum machines, looping and Hydra visuals.">Projet personnel, maintenant en bêta publique : un environnement de création musicale en temps réel où l’IA accompagne le jeu instrumental plutôt que de le remplacer. Synthés, claviers, machines vintage et contrôleurs MIDI dialoguent en direct avec la génération sonore par IA, les boîtes à rythmes, le looper et les visuels Hydra.</p><div class="portfolio-links"><a href="https://horschamp.ai.studio" target="_blank" rel="noopener" data-fr="Essayer l’app ↗" data-en="Try the app ↗">Essayer l’app ↗</a><a href="https://horschamp.vercel.app/" data-href-fr="https://horschamp.vercel.app/" data-href-en="https://horschamp.vercel.app/en/" target="_blank" rel="noopener" data-fr="Page du projet ↗" data-en="Project page ↗">Page du projet ↗</a></div><div class="portfolio-tags"><span>Google Lyria RealTime</span><span>Web Audio API</span><span>MIDI</span><span>Hydra</span><span>WebSockets</span></div></div>
+    </article>
+    <article class="portfolio-card reveal">
+      <div class="portfolio-visual carousel" role="group" aria-label="Technologia Formation — captures de formations en ligne"><div class="carousel-track" tabindex="0"><img src="img/technologia/01-cyber-crise-accueil.webp" alt="Formation e-learning sur la gestion de crise cyber : écran d’accueil et menu des modules (Articulate Storyline)" loading="lazy" draggable="false"><img src="img/technologia/02-cyber-crise-objectifs.webp" alt="Écran de bienvenue avec objectif d’apprentissage et narration" loading="lazy" draggable="false"><img src="img/technologia/03-capsules-video.webp" alt="Capsules vidéo tournées avec des comédien·ne·s : coordination du tournage et montage" loading="lazy" draggable="false"><img src="img/technologia/04-apprentissage-autonome.webp" alt="Parcours Rise 360 : leçon d’apprentissage autonome avec illustrations" loading="lazy" draggable="false"><img src="img/technologia/05-podcast.webp" alt="Leçon avec balado intégré et lecteur audio" loading="lazy" draggable="false"><img src="img/technologia/06-avant-la-pratique.webp" alt="Étapes avant la pratique en groupe : parcours guidé" loading="lazy" draggable="false"></div><button type="button" class="carousel-btn prev">‹</button><button type="button" class="carousel-btn next">›</button><div class="carousel-dots"></div><span class="carousel-count"></span></div>
+      <div class="portfolio-copy"><span class="portfolio-type">Gestion de projets &amp; design multimédia</span><h3>Technologia Formation — expériences d’apprentissage</h3><p data-fr="Gestion de projets de formation en ligne pour Metro, la Société québécoise des infrastructures, des CIUSSS, la Ville de Laval et Transcontinental. Production de bout en bout : scénarisation, storyboards, design, vidéo, audio et animation; coordination de tournages et accompagnement de l’équipe dans l’adoption de l’IA générative." data-en="Managed online learning projects for Metro, the Société québécoise des infrastructures, CIUSSS, Ville de Laval and Transcontinental. End-to-end production included scripting, storyboards, design, video, audio and animation, coordinating shoots and helping the team adopt generative AI.">Gestion de projets de formation en ligne pour Metro, la Société québécoise des infrastructures, des CIUSSS, la Ville de Laval et Transcontinental. Production de bout en bout : scénarisation, storyboards, design, vidéo, audio et animation; coordination de tournages et accompagnement de l’équipe dans l’adoption de l’IA générative.</p><div class="portfolio-tags"><span>Gestion de projet</span><span>UX/UI</span><span>Vidéo &amp; audio</span><span>Storyline / Rise</span><span>IA générative</span></div></div>
+    </article>
+    <article class="portfolio-card reveal">
+      <div class="portfolio-visual carousel beaucoup" role="group" aria-label="Accessoires et graphisme de décor — photos"><div class="carousel-track" tabindex="0"><img src="img/props/04-tournage-bout-du-monde.webp" alt="Tournage sous la pluie devant le kiosque « Bout du monde » : signalétique créée pour le décor" loading="lazy" draggable="false"><img src="img/props/02-mur-complot.webp" alt="Mur d’enquête d’un personnage : coupures de journaux, cartes et affiches « Disparu » créées pour la scène" loading="lazy" draggable="false"><img src="img/props/03-menu-casse-croute.webp" alt="Menu lumineux de casse-croûte conçu pour le décor, à l’écran" loading="lazy" draggable="false"><img src="img/props/01-credit-generique.webp" alt="Générique de fin : « Graphic Artist — Kim Maurice » dans l’équipe artistique de Montréal" loading="lazy" draggable="false"><img src="img/props/05-comptoir-bout-du-monde.webp" alt="Comptoir d’agence d’aventure : affiches, logo et dépliants conçus pour la scène" loading="lazy" draggable="false"><img src="img/props/06-depanneur.webp" alt="Façade de dépanneur la nuit : enseignes « Épicier licencié » et « Bière froide » pour le décor" loading="lazy" draggable="false"><img src="img/props/07-snack-bar.webp" alt="Casse-croûte « Wet Valley Snack Bar » : enseigne et menus d’époque créés pour le tournage" loading="lazy" draggable="false"><img src="img/props/08-emballages-epoque.webp" alt="Emballages d’épicerie d’époque recréés pour un décor" loading="lazy" draggable="false"><img src="img/props/09-paquets-cigarettes.webp" alt="Paquets de cigarettes d’époque recréés, en cours de montage" loading="lazy" draggable="false"><img src="img/props/10-pharmacie.webp" alt="Pots de pharmacie avec étiquettes de prescription fictives" loading="lazy" draggable="false"><img src="img/props/11-fiche-signaletique.webp" alt="Fiche signalétique avec photo et empreintes, accessoire de police" loading="lazy" draggable="false"><img src="img/props/12-bureau-forage.webp" alt="Mur de bureau d’une société de forage : cartes, graphiques et rapports fictifs" loading="lazy" draggable="false"><img src="img/props/13-seaux-danger.webp" alt="Seaux étiquetés « Poison » et « Explosif » pour un décor" loading="lazy" draggable="false"><img src="img/props/14-emballages.webp" alt="Emballages alimentaires d’époque imprimés pour un décor" loading="lazy" draggable="false"><img src="img/props/15-affiches.webp" alt="Affiches fictives : citation et compétition de skateboard" loading="lazy" draggable="false"><img src="img/props/16-depliants.webp" alt="Présentoir de dépliants et affiches d’un centre jeunesse fictif" loading="lazy" draggable="false"><img src="img/props/17-taxi.webp" alt="Taxi avec publicité de toit et identification « Jersey City » pour une scène" loading="lazy" draggable="false"><img src="img/props/18-menu-restaurant.webp" alt="Menu de brunch « Le Carré Vert » conçu pour un restaurant fictif" loading="lazy" draggable="false"><img src="img/props/19-affiche-bananes.webp" alt="Affiche d’épicerie « Plaisir de bananes »" loading="lazy" draggable="false"><img src="img/props/20-canette-limonata.webp" alt="Canette « Limonata pétillante » : étiquette conçue pour le décor" loading="lazy" draggable="false"><img src="img/props/21-etiquette-vin-rouge.webp" alt="Étiquette de vin « Les montagnes rouge »" loading="lazy" draggable="false"><img src="img/props/22-etiquette-chardonnay.webp" alt="Étiquette de chardonnay illustrée" loading="lazy" draggable="false"><img src="img/props/23-sac-papier.webp" alt="Sac de papier imprimé « Liquor Store »" loading="lazy" draggable="false"><img src="img/props/24-porte-cles.webp" alt="Porte-clés à l’effigie d’une équipe fictive" loading="lazy" draggable="false"><img src="img/props/25-dossiers-productions.webp" alt="Organisation des fichiers : un dossier par production et par accessoire" loading="lazy" draggable="false"><img src="img/props/26-liste-livrables.webp" alt="Liste des livrables d’une semaine de tournage (L’heure bleue) : factures, cartes, permis, étiquettes, chèques" loading="lazy" draggable="false"></div><button type="button" class="carousel-btn prev">‹</button><button type="button" class="carousel-btn next">›</button><div class="carousel-dots"></div><span class="carousel-count"></span></div>
+      <div class="portfolio-copy"><span class="portfolio-type">Design pour la production audiovisuelle</span><h3 data-fr="Cinéma et télévision — accessoires &amp; graphisme de décor" data-en="Film &amp; TV — props &amp; set graphics">Cinéma et télévision — accessoires &amp; graphisme de décor</h3><p data-fr="Graphisme de décor pour plus de 20 productions, dont Bad Blood, Unité 9, Kuessipan et Nadia, Butterfly : enseignes, emballages et étiquettes d’époque, affiches, documents, écrans et interfaces fictives. Collaboration avec les départements artistiques et la production pour que chaque accessoire soit crédible à l’image." data-en="Set graphics for 20+ productions, including Bad Blood, Unité 9, Kuessipan and Nadia, Butterfly: signage, period packaging and labels, posters, documents, screens and fictional interfaces. Worked with art departments and production so every prop reads true on camera.">Graphisme de décor pour plus de 20 productions, dont Bad Blood, Unité 9, Kuessipan et Nadia, Butterfly : enseignes, emballages et étiquettes d’époque, affiches, documents, écrans et interfaces fictives. Collaboration avec les départements artistiques et la production pour que chaque accessoire soit crédible à l’image.</p><div class="portfolio-links"><a href="https://www.imdb.com/name/nm9371635/" target="_blank" rel="noopener" data-fr="Voir mes crédits sur IMDb ↗" data-en="See my credits on IMDb ↗">Voir mes crédits sur IMDb ↗</a></div><div class="portfolio-tags"><span>Design d’interface</span><span>Motion design</span><span>Production TV</span><span>Adobe CC</span></div></div>
+    </article>
+    <article class="portfolio-card reveal">
+      <div class="portfolio-visual carousel" role="group" aria-label="Limpide — captures de l’application"><div class="carousel-track" tabindex="0"><img src="img/limpide/01.webp" alt="Limpide : page d’accueil, « Votre rapport d’imagerie, en mots clairs »" loading="lazy" draggable="false"><img src="img/limpide/02.webp" alt="Limpide : explication en bref d’un rapport fictif d’IRM du genou" loading="lazy" draggable="false"><img src="img/limpide/03.webp" alt="Limpide : les termes médicaux du rapport expliqués simplement" loading="lazy" draggable="false"><img src="img/limpide/04.webp" alt="Limpide : questions à poser au médecin, prêtes à imprimer" loading="lazy" draggable="false"></div><button type="button" class="carousel-btn prev">‹</button><button type="button" class="carousel-btn next">›</button><div class="carousel-dots"></div><span class="carousel-count"></span></div>
+      <div class="portfolio-copy"><span class="portfolio-type" data-fr="UX/UI santé · développement web" data-en="Health UX/UI · web development">UX/UI santé · développement web</span><h3>Limpide — un rapport d’imagerie en mots clairs</h3><p data-fr="Application web qui explique en langage clair les rapports d’imagerie médicale (radiographie, IRM, scan, échographie, mammographie) et prépare les questions à poser au médecin. Sans diagnostic, sans compte, rien n’est envoyé ni conservé. Conçue pour être lisible et accessible, en français et en anglais." data-en="A web app that explains medical imaging reports (X-ray, MRI, CT, ultrasound, mammogram) in plain language and prepares questions for the doctor. No diagnosis, no account, nothing is sent or stored. Designed to be readable and accessible, in French and English.">Application web qui explique en langage clair les rapports d’imagerie médicale (radiographie, IRM, scan, échographie, mammographie) et prépare les questions à poser au médecin. Sans diagnostic, sans compte, rien n’est envoyé ni conservé. Conçue pour être lisible et accessible, en français et en anglais.</p><div class="portfolio-links"><a href="/limpide/" target="_blank" rel="noopener" data-fr="Voir la démo ↗" data-en="See the demo ↗">Voir la démo ↗</a></div><div class="portfolio-tags"><span>UX/UI</span><span>Accessibilité</span><span>PWA</span><span>JavaScript</span><span>FR · EN</span></div></div>
+    </article>
+    <article class="portfolio-card reveal">
+      <div class="portfolio-visual"><img src="img/enquete/qui-doit-se-couvrir.webp" alt="Qui doit se couvrir? — page d’accueil du site de l’enquête Hors-cases : répertoire, compréhension des mots et témoignages" loading="lazy"></div>
+      <div class="portfolio-copy"><span class="portfolio-type" data-fr="Recherche · enquête indépendante · en cours" data-en="Research · independent investigation · in progress">Recherche · enquête indépendante · en cours</span><h3><span data-fr="Qui doit se couvrir? — enquête en cours" data-en="Who has to cover up? — investigation in progress">Qui doit se couvrir? — enquête en cours</span></h3><p data-fr="Enquête indépendante sur les règles vestimentaires des spas du Québec et de l’Ontario, pour rendre l’information accessible à la communauté queer. Collecte des données auprès de plus d’une centaine de lieux, rédaction, et répertoire web bilingue en cours de production." data-en="An independent investigation into the dress codes of spas in Quebec and Ontario, making the information accessible to the queer community. Data gathered from over a hundred venues, writing, and a bilingual web directory in production.">Enquête indépendante sur les règles vestimentaires des spas du Québec et de l’Ontario, pour rendre l’information accessible à la communauté queer. Collecte des données auprès de plus d’une centaine de lieux, rédaction, et répertoire web bilingue en cours de production.</p><div class="portfolio-tags"><span>Recherche</span><span>Collecte de données</span><span>Rédaction</span><span>Site bilingue</span></div></div>
+    </article>
+  </div>
+  <p class="portfolio-note" data-fr="Chaque projet montre une facette différente de mon approche : organiser la production, comprendre les contraintes techniques et contribuer à la création." data-en="Each project highlights a different part of my approach: coordinating production, understanding technical constraints and contributing creatively.">Chaque projet montre une facette différente de mon approche : organiser la production, comprendre les contraintes techniques et contribuer à la création.</p>
+</section>
+
+<!-- CE QUE JE FAIS -->
+<section id="ce-que-je-fais">
+  <div class="s-header reveal">
+    <h2 class="s-title" data-fr="Ce que je fais" data-en="What I do">Ce que je fais</h2>
+    <span class="s-count" data-fr="4 forces" data-en="4 strengths">4 forces</span>
+  </div>
+  <div class="exp-grid">
+    <div class="exp-card reveal">
+      <div class="exp-num">01</div>
+      <h3 data-fr="Coordination de projets &amp; production" data-en="Project coordination &amp; production">Coordination de projets &amp; production</h3>
       <ul>
-        <li data-fr="Échéanciers, livrables et suivi" data-en="Schedules, deliverables and follow-up">Échéanciers, livrables et suivi</li>
+        <li data-fr="Échéanciers, livrables, budgets et suivi" data-en="Schedules, deliverables, budgets and follow-up">Échéanciers, livrables, budgets et suivi</li>
         <li data-fr="Équipes, artistes, fournisseurs et bénévoles" data-en="Teams, artists, vendors and volunteers">Équipes, artistes, fournisseurs et bénévoles</li>
-        <li data-fr="Logistique, budgets et coordination terrain" data-en="Logistics, budgets and on-site coordination">Logistique, budgets et coordination terrain</li>
-        <li data-fr="Coordination numérique : horaires, présences, équipements et outils de production" data-en="Digital coordination: schedules, attendance, equipment and production tools">Coordination numérique : horaires, présences, équipements et outils de production</li>
-      </ul>
-      <a class="pillar-link" href="#projets" data-fr="Voir MAPP_MTL &amp; ASIASIE ↗" data-en="Explore MAPP_MTL &amp; ASIASIE ↗">Voir MAPP_MTL &amp; ASIASIE ↗</a>
-    </article>
-    <article class="pillar reveal">
-      <span class="pillar-index">02 / TECHNIQUE</span>
-      <h3 data-fr="Coordination technique &amp; audiovisuelle" data-en="Technical &amp; audiovisual coordination">Coordination technique &amp; audiovisuelle</h3>
-      <p data-fr="Comprendre les besoins techniques et les transformer en installations et opérations fiables sur le terrain." data-en="Translate technical requirements into reliable setups and on-site operations.">Comprendre les besoins techniques et les transformer en installations et opérations fiables sur le terrain.</p>
-      <ul>
-        <li data-fr="Son, vidéo, projection et équipement" data-en="Sound, video, projection and equipment">Son, vidéo, projection et équipement</li>
-        <li data-fr="Plans électriques, visites de site et logistique" data-en="Electrical plans, site visits and logistics">Plans électriques, visites de site et logistique</li>
-        <li data-fr="Résolution de problèmes en contexte réel" data-en="Practical problem-solving on site">Résolution de problèmes en contexte réel</li>
-        <li data-fr="Ingénierie du son sur site · points de vente (iPads, Square, Wi-Fi)" data-en="On-site sound engineering · point-of-sale systems (iPads, Square, Wi-Fi)">Ingénierie du son sur site · points de vente (iPads, Square, Wi-Fi)</li>
-      </ul>
-      <a class="pillar-link" href="#projets" data-fr="Voir les productions terrain ↗" data-en="Explore on-site productions ↗">Voir les productions terrain ↗</a>
-    </article>
-    <article class="pillar reveal">
-      <span class="pillar-index">03 / CRÉATION &amp; NUMÉRIQUE</span>
-      <h3 data-fr="Artiste numérique &amp; développeuse créative" data-en="Digital artist &amp; creative developer">Artiste numérique &amp; développeuse créative</h3>
-      <p data-fr="Imaginer et prototyper des outils, interfaces et expériences où se rencontrent son, image, code et interaction." data-en="Imagine and prototype tools, interfaces and experiences at the intersection of sound, image, code and interaction.">Imaginer et prototyper des outils, interfaces et expériences où se rencontrent son, image, code et interaction.</p>
-      <ul>
-        <li data-fr="Applications web et outils de production : TypeScript, LitElement, PWA mobile" data-en="Web apps and production tools: TypeScript, LitElement, mobile PWA">Applications web et outils de production : TypeScript, LitElement, PWA mobile</li>
-        <li data-fr="Performance sonore, vidéo et installations interactives" data-en="Sound performance, video and interactive installations">Performance sonore, vidéo et installations interactives</li>
-        <li data-fr="Prototypage, IA et technologies créatives" data-en="Prototyping, AI and creative technologies">Prototypage, IA et technologies créatives</li>
-        <li data-fr="IA générative : images, son en temps réel, agents, code assisté" data-en="Generative AI: images, real-time sound, agents, AI-assisted code">IA générative : images, son en temps réel, agents, code assisté</li>
-      </ul>
-      <a class="pillar-link" href="#projets" data-fr="Voir Hors Champ &amp; Limpide ↗" data-en="Explore Hors Champ &amp; Limpide ↗">Voir Hors Champ &amp; Limpide ↗</a>
-    </article>
-  </div>
-</section>
-
-<!-- EXPERTISE -->
-<section id="expertise">
-  <div class="s-header reveal">
-    <h2 class="s-title" data-fr="Expertises" data-en="Expertise">Expertises</h2>
-    <span class="s-count" data-fr="08 domaines" data-en="08 areas">08 domaines</span>
-  </div>
-  <div class="exp-grid">
-    <div class="exp-card reveal">
-      <div class="exp-num">01</div>
-      <h3 data-fr="Coordination de projets d’artistes &amp; de festivals" data-en="Artist project &amp; festival coordination">Coordination de projets d’artistes &amp; de festivals</h3>
-      <ul>
-        <li data-fr="Calendriers, livrables, échéances" data-en="Schedules, deliverables, deadlines">Calendriers, livrables, échéances</li>
-        <li data-fr="Relations artistes, partenaires, fournisseurs" data-en="Artist, partner &amp; vendor relations">Relations artistes, partenaires, fournisseurs</li>
-        <li data-fr="Booking, appels à artistes, logistique" data-en="Booking, artist calls, logistics">Booking, appels à artistes, logistique</li>
-        <li data-fr="Suivi budgétaire · Google Sheets &amp; Docs" data-en="Budget tracking · Google Sheets &amp; Docs">Suivi budgétaire · Google Sheets &amp; Docs</li>
-        <li data-fr="Minutage, montage et démontage, plans électriques, permis municipaux" data-en="Run-of-show, build and strike, electrical plans, municipal permits">Minutage, montage et démontage, plans électriques, permis municipaux</li>
-        <li data-fr="Commandites, subventions · coordination numérique (Notion, Make.com, Tally)" data-en="Sponsorships, grants · digital coordination (Notion, Make.com, Tally)">Commandites, subventions · coordination numérique (Notion, Make.com, Tally)</li>
+        <li data-fr="Minutage, montage et démontage, plans électriques, permis" data-en="Run-of-show, build and strike, electrical plans, permits">Minutage, montage et démontage, plans électriques, permis</li>
+        <li data-fr="Commandites, subventions, outils de coordination (Notion, Google Workspace)" data-en="Sponsorships, grants, coordination tools (Notion, Google Workspace)">Commandites, subventions, outils de coordination (Notion, Google Workspace)</li>
       </ul>
     </div>
     <div class="exp-card reveal">
       <div class="exp-num">02</div>
-      <h3 data-fr="Musique &amp; son" data-en="Music &amp; sound">Musique &amp; son</h3>
+      <h3 data-fr="Développement &amp; outils numériques" data-en="Development &amp; digital tools">Développement &amp; outils numériques</h3>
       <ul>
-        <li data-fr="URA, musique pour l'artiste Kimura Byol — Centre PHI" data-en="URA, music for artist Kimura Byol — Centre PHI">URA, musique pour l'artiste Kimura Byol — Centre PHI</li>
-        <li data-fr="Bandes sonores pour des artistes" data-en="Soundtracks for artists">Bandes sonores pour des artistes</li>
-        <li data-fr="Performances : Cabaret Tollé · Endlesss · Suoni per il Popolo / Filles-troniques · Dyke Air (Paris)" data-en="Performances: Cabaret Tollé · Endlesss · Suoni per il Popolo / Filles-troniques · Dyke Air (Paris)">Performances : Cabaret Tollé · Endlesss · Suoni per il Popolo / Filles-troniques · Dyke Air (Paris)</li>
-        <li data-fr="Émission de recherche musicale — Still FM, N10.AS" data-en="Music discovery radio show — Still FM, N10.AS">Émission de recherche musicale — Still FM, N10.AS</li>
-        <li data-fr="Synthés · machines &amp; instruments vintage · Ableton" data-en="Synths · vintage machines &amp; instruments · Ableton">Synthés · machines &amp; instruments vintage · Ableton</li>
+        <li data-fr="Web apps et PWA : TypeScript, LitElement, Vite" data-en="Web apps and PWAs: TypeScript, LitElement, Vite">Web apps et PWA : TypeScript, LitElement, Vite</li>
+        <li data-fr="Automatisation : Google Apps Script, API Gemini, Claude Code" data-en="Automation: Google Apps Script, Gemini API, Claude Code">Automatisation : Google Apps Script, API Gemini, Claude Code</li>
+        <li data-fr="UX/UI, prototypage, e-learning (Storyline, Rise)" data-en="UX/UI, prototyping, e-learning (Storyline, Rise)">UX/UI, prototypage, e-learning (Storyline, Rise)</li>
+        <li data-fr="IA générative intégrée au travail des équipes" data-en="Generative AI built into team workflows">IA générative intégrée au travail des équipes</li>
       </ul>
     </div>
     <div class="exp-card reveal">
       <div class="exp-num">03</div>
-      <h3 data-fr="Contenus vidéo &amp; numériques" data-en="Video &amp; digital content">Contenus vidéo &amp; numériques</h3>
+      <h3 data-fr="Son, image &amp; création" data-en="Sound, image &amp; creative work">Son, image &amp; création</h3>
       <ul>
-        <li data-fr="Montage vidéo, motion design" data-en="Video editing, motion design">Montage vidéo, motion design</li>
-        <li data-fr="Visuels pour réseaux sociaux &amp; promo" data-en="Social &amp; promo visuals">Visuels pour réseaux sociaux &amp; promo</li>
-        <li data-fr="Design sonore · Cinéma/TV (20+ productions)" data-en="Sound design · Film/TV (20+ productions)">Design sonore · Cinéma/TV (20+ productions)</li>
+        <li data-fr="Son et audiovisuel sur site, ingénierie du son" data-en="On-site sound and AV, sound engineering">Son et audiovisuel sur site, ingénierie du son</li>
+        <li data-fr="Vidéo, motion design, graphisme de décor cinéma et télé" data-en="Video, motion design, film and TV set graphics">Vidéo, motion design, graphisme de décor cinéma et télé</li>
+        <li data-fr="Musique, VJ, performances et installations interactives" data-en="Music, VJing, performances and interactive installations">Musique, VJ, performances et installations interactives</li>
+        <li data-fr="Adobe CC, DaVinci Resolve, Ableton, TouchDesigner" data-en="Adobe CC, DaVinci Resolve, Ableton, TouchDesigner">Adobe CC, DaVinci Resolve, Ableton, TouchDesigner</li>
       </ul>
     </div>
     <div class="exp-card reveal">
       <div class="exp-num">04</div>
-      <h3 data-fr="Design UX/UI" data-en="UX/UI Design">Design UX/UI</h3>
+      <h3 data-fr="Soutien TI &amp; résolution de problèmes" data-en="IT support &amp; problem solving">Soutien TI &amp; résolution de problèmes</h3>
       <ul>
-        <li data-fr="Recherche utilisateur" data-en="User research">Recherche utilisateur</li>
-        <li data-fr="Wireframing & prototypage" data-en="Wireframing & prototyping">Wireframing & prototypage</li>
-        <li data-fr="Tests utilisateurs" data-en="User testing">Tests utilisateurs</li>
-      </ul>
-    </div>
-    <div class="exp-card reveal">
-      <div class="exp-num">05</div>
-      <h3 data-fr="E-Learning" data-en="E-Learning">E-Learning</h3>
-      <ul>
-        <li data-fr="Scénarisation, storyboards" data-en="Scripting, storyboards">Scénarisation, storyboards</li>
-        <li>LMS</li>
-        <li>Articulate Storyline / Rise</li>
-      </ul>
-    </div>
-    <div class="exp-card reveal">
-      <div class="exp-num">06</div>
-      <h3 data-fr="Développement" data-en="Development">Développement</h3>
-      <ul>
-        <li>TypeScript · LitElement · Vite</li>
-        <li>HTML · CSS · JS · React · Next.js</li>
-        <li>Three.js · WebGL · Python · API</li>
-        <li>Web Audio API · WebRTC (PeerJS) · MediaPipe</li>
-        <li data-fr="Interactif : manette par téléphone (QR), audio-réactif, suivi du visage" data-en="Interactive: phone-as-remote (QR), audio-reactive, face tracking">Interactif : manette par téléphone (QR), audio-réactif, suivi du visage</li>
-        <li data-fr="OSC · FFmpeg · en exploration : Godot 4, ossia score, GStreamer" data-en="OSC · FFmpeg · exploring: Godot 4, ossia score, GStreamer">OSC · FFmpeg · en exploration : Godot 4, ossia score, GStreamer</li>
-        <li data-fr="GitHub · applications web mobiles (PWA)" data-en="GitHub · mobile web apps (PWA)">GitHub · applications web mobiles (PWA)</li>
-        <li data-fr="Web app publique de festival · outils internes et automatisation" data-en="Public festival web app · internal tools and automation">Web app publique de festival · outils internes et automatisation</li>
-      </ul>
-    </div>
-    <div class="exp-card reveal">
-      <div class="exp-num">07</div>
-      <h3 data-fr="IA Générative" data-en="Generative AI">IA Générative</h3>
-      <ul>
-        <li>Claude Code · Stable Diffusion · ComfyUI</li>
-        <li data-fr="API : Google AI, Gemini, Lyria" data-en="API: Google AI, Gemini, Lyria">API : Google AI, Gemini, Lyria</li>
-        <li data-fr="Agents IA, prompt engineering" data-en="AI agents, prompt engineering">Agents IA, prompt engineering</li>
-        <li data-fr="Images : Stable Diffusion, ComfyUI, workflows Python" data-en="Images: Stable Diffusion, ComfyUI, Python workflows">Images : Stable Diffusion, ComfyUI, workflows Python</li>
-        <li data-fr="Son : génération musicale en temps réel avec Google Lyria RealTime (Hors Champ)" data-en="Sound: real-time music generation with Google Lyria RealTime (Hors Champ)">Son : génération musicale en temps réel avec Google Lyria RealTime (Hors Champ)</li>
-        <li data-fr="Code assisté par IA : Claude Code, outils internes et automatisation avec Gemini" data-en="AI-assisted development: Claude Code, internal tools and automation with Gemini">Code assisté par IA : Claude Code, outils internes et automatisation avec Gemini</li>
-        <li data-fr="Intégration pionnière dans les workflows d’une équipe et accompagnement à l’adoption (Technologia Formation)" data-en="Pioneering integration into a team’s workflows and adoption support (Technologia Formation)">Intégration pionnière dans les workflows d’une équipe et accompagnement à l’adoption (Technologia Formation)</li>
-        <li data-fr="Exploration de ces outils dès leurs débuts" data-en="Working with these tools since their early days">Exploration de ces outils dès leurs débuts</li>
-      </ul>
-    </div>
-    <div class="exp-card reveal">
-      <div class="exp-num">08</div>
-      <h3 data-fr="Outils" data-en="Tools">Outils</h3>
-      <ul>
-        <li>Google Sheets · Docs · Apps Script</li>
-        <li>Notion · Make.com · Tally · Webflow</li>
-        <li>Adobe CC · Premiere · Audition</li>
-        <li>Figma · Adobe XD · Canva</li>
-        <li>Articulate Storyline</li>
-        <li>DaVinci Resolve</li>
-        <li>Ableton · Logic Pro</li>
-        <li>Max/MSP</li>
-        <li>TouchDesigner</li>
-        <li>p5.js · Processing · SketchUp</li>
-        <li>GitHub</li>
-        <li>Asana · Monday · Airtable · Trello · Slack</li>
-        <li>Microsoft Project · Smartsheet</li>
-        <li>WordPress · Mailchimp · Cyberimpact</li>
-        <li data-fr="Portails de subventions : CALQ, Conseil des arts du Canada, CAM" data-en="Grant portals: CALQ, Canada Council for the Arts, CAM">Portails de subventions : CALQ, Conseil des arts du Canada, CAM</li>
-        <li data-fr="Plans électriques et de site : Canva et IA (Claude)" data-en="Electrical and site plans: Canva and AI (Claude)">Plans électriques et de site : Canva et IA (Claude)</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- SOUTIEN TI -->
-<section id="soutien-ti">
-  <div class="s-header reveal">
-    <h2 class="s-title" data-fr="Soutien TI · niveau 1" data-en="IT support · level 1">Soutien TI · niveau 1</h2>
-    <span class="s-count" data-fr="tous les médiums" data-en="every medium">tous les médiums</span>
-  </div>
-  <p class="ti-intro reveal" data-fr="Je suis vraiment à l’aise avec les TI. Un ordi qui ne démarre pas, une imprimante qui boude, un projecteur muet cinq minutes avant le show : <strong>j’aime résoudre des problèmes</strong>, et j’aime quand mes journées ne se ressemblent jamais." data-en="I’m genuinely at ease with IT. A computer that won’t boot, a stubborn printer, a silent projector five minutes before showtime: <strong>I love solving problems</strong>, and I love it when no two days are alike.">Je suis vraiment à l’aise avec les TI. Un ordi qui ne démarre pas, une imprimante qui boude, un projecteur muet cinq minutes avant le show : <strong>j’aime résoudre des problèmes</strong>, et j’aime quand mes journées ne se ressemblent jamais.</p>
-  <div class="exp-grid">
-    <div class="exp-card reveal">
-      <div class="exp-num">01</div>
-      <h3 data-fr="Accueil &amp; diagnostic" data-en="Intake &amp; troubleshooting">Accueil &amp; diagnostic</h3>
-      <ul>
-        <li data-fr="Écoute, bonnes questions, reproduction du problème" data-en="Listening, asking the right questions, reproducing the issue">Écoute, bonnes questions, reproduction du problème</li>
-        <li data-fr="Résolution au premier contact, en personne ou à distance" data-en="First-contact resolution, on site or remote">Résolution au premier contact, en personne ou à distance</li>
-        <li data-fr="Suivi des demandes et documentation claire des solutions" data-en="Ticket follow-up and clear documentation of fixes">Suivi des demandes et documentation claire des solutions</li>
-        <li data-fr="Escalade bien préparée vers le niveau 2" data-en="Well-prepared escalation to level 2">Escalade bien préparée vers le niveau 2</li>
-      </ul>
-    </div>
-    <div class="exp-card reveal">
-      <div class="exp-num">02</div>
-      <h3 data-fr="Postes de travail &amp; appareils" data-en="Workstations &amp; devices">Postes de travail &amp; appareils</h3>
-      <ul>
-        <li data-fr="macOS, Windows, iOS, Android" data-en="macOS, Windows, iOS, Android">macOS, Windows, iOS, Android</li>
-        <li data-fr="Installation, configuration, mises à jour, pilotes" data-en="Setup, configuration, updates, drivers">Installation, configuration, mises à jour, pilotes</li>
-        <li data-fr="Imprimantes, écrans, périphériques" data-en="Printers, displays, peripherals">Imprimantes, écrans, périphériques</li>
-        <li data-fr="Migration et fusion de profils utilisateurs sans perte de données" data-en="User profile migration and merging with no data loss">Migration et fusion de profils utilisateurs sans perte de données</li>
-        <li data-fr="Sauvegardes et récupération de fichiers" data-en="Backups and file recovery">Sauvegardes et récupération de fichiers</li>
-      </ul>
-    </div>
-    <div class="exp-card reveal">
-      <div class="exp-num">03</div>
-      <h3 data-fr="Comptes, accès &amp; logiciels" data-en="Accounts, access &amp; software">Comptes, accès &amp; logiciels</h3>
-      <ul>
-        <li data-fr="Google Workspace · Microsoft 365" data-en="Google Workspace · Microsoft 365">Google Workspace · Microsoft 365</li>
-        <li data-fr="Mots de passe, authentification à deux facteurs, sécurité des comptes" data-en="Passwords, two-factor authentication, account security">Mots de passe, authentification à deux facteurs, sécurité des comptes</li>
-        <li data-fr="Partages et permissions (Drive, dossiers, équipes)" data-en="Sharing and permissions (Drive, folders, teams)">Partages et permissions (Drive, dossiers, équipes)</li>
-        <li data-fr="Installation de logiciels et gestion des licences (Adobe, Office…)" data-en="Software installs and licence management (Adobe, Office…)">Installation de logiciels et gestion des licences (Adobe, Office…)</li>
-      </ul>
-    </div>
-    <div class="exp-card reveal">
-      <div class="exp-num">04</div>
-      <h3 data-fr="Réseau &amp; audiovisuel" data-en="Network &amp; AV">Réseau &amp; audiovisuel</h3>
-      <ul>
-        <li data-fr="Wi-Fi, routeurs, connectivité de base" data-en="Wi-Fi, routers, basic connectivity">Wi-Fi, routeurs, connectivité de base</li>
-        <li data-fr="Domaines et DNS, hébergement de sites (GitHub Pages)" data-en="Domains and DNS, website hosting (GitHub Pages)">Domaines et DNS, hébergement de sites (GitHub Pages)</li>
-        <li data-fr="Projecteurs, écrans, son, régie de festival" data-en="Projectors, screens, sound, festival control room">Projecteurs, écrans, son, régie de festival</li>
-        <li data-fr="Dépannage sur le terrain, sous pression" data-en="On-site troubleshooting under pressure">Dépannage sur le terrain, sous pression</li>
-      </ul>
-    </div>
-    <div class="exp-card reveal">
-      <div class="exp-num">05</div>
-      <h3 data-fr="Savoir-être" data-en="Soft skills">Savoir-être</h3>
-      <ul>
-        <li data-fr="Patience et vulgarisation : j’explique sans jargon" data-en="Patience and plain language: I explain without jargon">Patience et vulgarisation : j’explique sans jargon</li>
-        <li data-fr="Formation des utilisateurs (conceptrice de formations e-learning)" data-en="User training (e-learning course designer)">Formation des utilisateurs (conceptrice de formations e-learning)</li>
-        <li data-fr="Calme, méthode et sens des priorités" data-en="Calm, methodical, good at prioritizing">Calme, méthode et sens des priorités</li>
-        <li data-fr="Curiosité : j’apprends vite les nouveaux outils" data-en="Curious: I pick up new tools fast">Curiosité : j’apprends vite les nouveaux outils</li>
-      </ul>
-    </div>
-    <div class="exp-card reveal">
-      <div class="exp-num">06</div>
-      <h3 data-fr="Logiciels créatifs &amp; multimédia" data-en="Creative &amp; multimedia software">Logiciels créatifs &amp; multimédia</h3>
-      <ul>
-        <li data-fr="Adobe Creative Cloud · Ableton · Office" data-en="Adobe Creative Cloud · Ableton · Office">Adobe Creative Cloud · Ableton · Office</li>
-        <li data-fr="Formats et conversions audio/vidéo (FFmpeg)" data-en="Audio/video formats and conversion (FFmpeg)">Formats et conversions audio/vidéo (FFmpeg)</li>
-        <li data-fr="Câblage HDMI, audio, adaptateurs : ça marche du premier coup" data-en="HDMI, audio cables, adapters: working on the first try">Câblage HDMI, audio, adaptateurs : ça marche du premier coup</li>
-        <li data-fr="Sites web et publication : WordPress, GitHub" data-en="Websites and publishing: WordPress, GitHub">Sites web et publication : WordPress, GitHub</li>
+        <li data-fr="Soutien de niveau 1 : diagnostic, postes, comptes et accès" data-en="Level 1 support: troubleshooting, workstations, accounts and access">Soutien de niveau 1 : diagnostic, postes, comptes et accès</li>
+        <li data-fr="macOS, Windows, iOS, Android · Google Workspace, Microsoft 365" data-en="macOS, Windows, iOS, Android · Google Workspace, Microsoft 365">macOS, Windows, iOS, Android · Google Workspace, Microsoft 365</li>
+        <li data-fr="Réseau, Wi-Fi, points de vente, projecteurs et son" data-en="Network, Wi-Fi, point of sale, projectors and sound">Réseau, Wi-Fi, points de vente, projecteurs et son</li>
+        <li data-fr="Patience, vulgarisation et formation des utilisateurs" data-en="Patience, plain language and user training">Patience, vulgarisation et formation des utilisateurs</li>
       </ul>
     </div>
   </div>
@@ -1362,46 +1215,6 @@
   </div>
 </section>
 
-<!-- PROJETS / ÉTUDES DE CAS -->
-<section id="projets">
-  <div class="s-header reveal">
-    <h2 class="s-title" data-fr="Des projets, trois expertises" data-en="Projects across three strengths">Des projets, trois expertises</h2>
-    <span class="s-count" data-fr="Production · création · technologie" data-en="Production · creativity · technology">Production · création · technologie</span>
-  </div>
-  <p class="portfolio-intro" data-fr="Une sélection de projets qui montre ma façon de travailler : comprendre les besoins, organiser les personnes et les moyens, résoudre les enjeux techniques et livrer des expériences utiles et sensibles." data-en="A selection showing how I work: understand the brief, coordinate people and resources, solve technical challenges and deliver useful, thoughtful experiences.">Une sélection de projets qui montre ma façon de travailler : comprendre les besoins, organiser les personnes et les moyens, résoudre les enjeux techniques et livrer des expériences utiles et sensibles.</p>
-  <div class="portfolio-grid">
-    <article class="portfolio-card reveal">
-      <div class="portfolio-visual"><img src="img/mapp-webapp.jpg" alt="MAPP_X : la web app officielle du festival sur téléphone" loading="lazy"></div>
-      <div class="portfolio-copy"><span class="portfolio-type">Coordination numérique &amp; production de festival</span><h3>MAPP_MTL — festival international de projection mapping</h3><p data-fr="Coordination du minutage et des échéanciers de montage, diffusion et démontage; liens avec artistes, fournisseurs, contractuels et bénévoles. Contribution aux visites de terrain, plans électriques et démarches de permis. Développement d’outils numériques pour les horaires, disponibilités, présences et équipements, ainsi que de la page de dépôt vidéo de MINUTE_MAPP 2026." data-en="Coordinated run-of-show and build, presentation and strike schedules; worked with artists, vendors, contractors and volunteers. Supported site visits, electrical plans and permit processes. Built digital tools for schedules, availability, volunteer attendance and equipment, plus the MINUTE_MAPP 2026 video submission page.">Coordination du minutage et des échéanciers de montage, diffusion et démontage; liens avec artistes, fournisseurs, contractuels et bénévoles. Contribution aux visites de terrain, plans électriques et démarches de permis. Développement d’outils numériques pour les horaires, disponibilités, présences et équipements, ainsi que de la page de dépôt vidéo de MINUTE_MAPP 2026.</p><div class="portfolio-tags"><span>Production</span><span>Artistes &amp; équipes</span><span>Web app</span><span>TypeScript</span><span>Google Apps Script</span></div></div>
-    </article>
-    <article class="portfolio-card reveal">
-      <div class="portfolio-visual carousel" role="group" aria-label="Web apps des festivals ASIASIE, YATAI MTL et POCHA MTL"><div class="carousel-track" tabindex="0"><img src="img/apps/pocha-mtl-webapp.webp" alt="POCHA MTL : la web app du festival sur téléphone, programmation complète, favoris et alertes" loading="lazy" draggable="false"><img src="img/apps/yatai-mtl-webapp.webp" alt="YATAI MTL : la web app du festival, programmation, favoris, infos et carte du site" loading="lazy" draggable="false"><img src="img/apps/festival-asiasie-webapp.webp" alt="Festival ASIASIE : la web app de la programmation officielle avec compte à rebours" loading="lazy" draggable="false"></div><button type="button" class="carousel-btn prev">‹</button><button type="button" class="carousel-btn next">›</button><div class="carousel-dots"></div><span class="carousel-count"></span></div>
-      <div class="portfolio-copy"><span class="portfolio-type">Coordination de production, numérique, son &amp; AV</span><h3>ASIASIE — YATAI MTL, POCHA MTL et Semaine du Japon</h3><p data-fr="Coordination du minutage en soutien à la direction de production et responsabilité du son et de l’audiovisuel sur site : équipement, installation et soutien aux artistes. Mise en place des points de vente avec iPads, Square et Wi-Fi, puis suivi des ventes des bars et de la cantine. Conception et développement des web apps des festivals (Festival ASIASIE, YATAI MTL, POCHA MTL) : programmation complète, favoris et alertes, infos et carte du site, ainsi que d’outils numériques internes." data-en="Coordinated event timing in support of production management and led on-site sound and audiovisual operations, including equipment, setup and artist support. Set up point-of-sale systems using iPads, Square and Wi-Fi, and tracked bar and canteen sales. Designed and built the festival web apps (Festival ASIASIE, YATAI MTL, POCHA MTL): full program, favourites and alerts, info and site map, plus internal digital tools.">Coordination du minutage en soutien à la direction de production et responsabilité du son et de l’audiovisuel sur site : équipement, installation et soutien aux artistes. Mise en place des points de vente avec iPads, Square et Wi-Fi, puis suivi des ventes des bars et de la cantine. Conception et développement des web apps des festivals (Festival ASIASIE, YATAI MTL, POCHA MTL) : programmation complète, favoris et alertes, infos et carte du site, ainsi que d’outils numériques internes.</p><div class="portfolio-tags"><span>Son &amp; AV</span><span>Logistique</span><span>Square</span><span>Wi-Fi</span><span>Applications web</span></div></div>
-    </article>
-    <article class="portfolio-card reveal">
-      <div class="portfolio-visual"><img src="img/horschamp-app.webp" alt="Hors Champ — interface de l’app : séquenceur, contextes musicaux et rack d’effets" loading="lazy"></div>
-      <div class="portfolio-copy"><span class="portfolio-type">Recherche artistique &amp; prototypage</span><h3>Hors Champ — instrument musical augmenté par l’IA</h3><p data-fr="Projet personnel, maintenant en bêta publique : un environnement de création musicale en temps réel où l’IA accompagne le jeu instrumental plutôt que de le remplacer. Synthés, claviers, machines vintage et contrôleurs MIDI dialoguent en direct avec la génération sonore par IA, les boîtes à rythmes, le looper et les visuels Hydra." data-en="Personal project, now in public beta: a real-time music environment where AI accompanies live instrumental performance rather than replacing it. Synths, keyboards, vintage machines and MIDI controllers interact live with AI sound generation, drum machines, looping and Hydra visuals.">Projet personnel, maintenant en bêta publique : un environnement de création musicale en temps réel où l’IA accompagne le jeu instrumental plutôt que de le remplacer. Synthés, claviers, machines vintage et contrôleurs MIDI dialoguent en direct avec la génération sonore par IA, les boîtes à rythmes, le looper et les visuels Hydra.</p><div class="portfolio-links"><a href="https://horschamp.ai.studio" target="_blank" rel="noopener" data-fr="Essayer l’app ↗" data-en="Try the app ↗">Essayer l’app ↗</a><a href="https://horschamp.vercel.app/" data-href-fr="https://horschamp.vercel.app/" data-href-en="https://horschamp.vercel.app/en/" target="_blank" rel="noopener" data-fr="Page du projet ↗" data-en="Project page ↗">Page du projet ↗</a></div><div class="portfolio-tags"><span>Google Lyria RealTime</span><span>Web Audio API</span><span>MIDI</span><span>Hydra</span><span>WebSockets</span></div></div>
-    </article>
-    <article class="portfolio-card reveal">
-      <div class="portfolio-visual carousel" role="group" aria-label="Technologia Formation — captures de formations en ligne"><div class="carousel-track" tabindex="0"><img src="img/technologia/01-cyber-crise-accueil.webp" alt="Formation e-learning sur la gestion de crise cyber : écran d’accueil et menu des modules (Articulate Storyline)" loading="lazy" draggable="false"><img src="img/technologia/02-cyber-crise-objectifs.webp" alt="Écran de bienvenue avec objectif d’apprentissage et narration" loading="lazy" draggable="false"><img src="img/technologia/03-capsules-video.webp" alt="Capsules vidéo tournées avec des comédien·ne·s : coordination du tournage et montage" loading="lazy" draggable="false"><img src="img/technologia/04-apprentissage-autonome.webp" alt="Parcours Rise 360 : leçon d’apprentissage autonome avec illustrations" loading="lazy" draggable="false"><img src="img/technologia/05-podcast.webp" alt="Leçon avec balado intégré et lecteur audio" loading="lazy" draggable="false"><img src="img/technologia/06-avant-la-pratique.webp" alt="Étapes avant la pratique en groupe : parcours guidé" loading="lazy" draggable="false"></div><button type="button" class="carousel-btn prev">‹</button><button type="button" class="carousel-btn next">›</button><div class="carousel-dots"></div><span class="carousel-count"></span></div>
-      <div class="portfolio-copy"><span class="portfolio-type">Gestion de projets &amp; design multimédia</span><h3>Technologia Formation — expériences d’apprentissage</h3><p data-fr="Gestion de projets de formation en ligne pour Metro, la Société québécoise des infrastructures, des CIUSSS, la Ville de Laval et Transcontinental. Production de bout en bout : scénarisation, storyboards, design, vidéo, audio et animation; coordination de tournages et accompagnement de l’équipe dans l’adoption de l’IA générative." data-en="Managed online learning projects for Metro, the Société québécoise des infrastructures, CIUSSS, Ville de Laval and Transcontinental. End-to-end production included scripting, storyboards, design, video, audio and animation, coordinating shoots and helping the team adopt generative AI.">Gestion de projets de formation en ligne pour Metro, la Société québécoise des infrastructures, des CIUSSS, la Ville de Laval et Transcontinental. Production de bout en bout : scénarisation, storyboards, design, vidéo, audio et animation; coordination de tournages et accompagnement de l’équipe dans l’adoption de l’IA générative.</p><div class="portfolio-tags"><span>Gestion de projet</span><span>UX/UI</span><span>Vidéo &amp; audio</span><span>Storyline / Rise</span><span>IA générative</span></div></div>
-    </article>
-    <article class="portfolio-card reveal">
-      <div class="portfolio-visual carousel beaucoup" role="group" aria-label="Accessoires et graphisme de décor — photos"><div class="carousel-track" tabindex="0"><img src="img/props/04-tournage-bout-du-monde.webp" alt="Tournage sous la pluie devant le kiosque « Bout du monde » : signalétique créée pour le décor" loading="lazy" draggable="false"><img src="img/props/02-mur-complot.webp" alt="Mur d’enquête d’un personnage : coupures de journaux, cartes et affiches « Disparu » créées pour la scène" loading="lazy" draggable="false"><img src="img/props/03-menu-casse-croute.webp" alt="Menu lumineux de casse-croûte conçu pour le décor, à l’écran" loading="lazy" draggable="false"><img src="img/props/01-credit-generique.webp" alt="Générique de fin : « Graphic Artist — Kim Maurice » dans l’équipe artistique de Montréal" loading="lazy" draggable="false"><img src="img/props/05-comptoir-bout-du-monde.webp" alt="Comptoir d’agence d’aventure : affiches, logo et dépliants conçus pour la scène" loading="lazy" draggable="false"><img src="img/props/06-depanneur.webp" alt="Façade de dépanneur la nuit : enseignes « Épicier licencié » et « Bière froide » pour le décor" loading="lazy" draggable="false"><img src="img/props/07-snack-bar.webp" alt="Casse-croûte « Wet Valley Snack Bar » : enseigne et menus d’époque créés pour le tournage" loading="lazy" draggable="false"><img src="img/props/08-emballages-epoque.webp" alt="Emballages d’épicerie d’époque recréés pour un décor" loading="lazy" draggable="false"><img src="img/props/09-paquets-cigarettes.webp" alt="Paquets de cigarettes d’époque recréés, en cours de montage" loading="lazy" draggable="false"><img src="img/props/10-pharmacie.webp" alt="Pots de pharmacie avec étiquettes de prescription fictives" loading="lazy" draggable="false"><img src="img/props/11-fiche-signaletique.webp" alt="Fiche signalétique avec photo et empreintes, accessoire de police" loading="lazy" draggable="false"><img src="img/props/12-bureau-forage.webp" alt="Mur de bureau d’une société de forage : cartes, graphiques et rapports fictifs" loading="lazy" draggable="false"><img src="img/props/13-seaux-danger.webp" alt="Seaux étiquetés « Poison » et « Explosif » pour un décor" loading="lazy" draggable="false"><img src="img/props/14-emballages.webp" alt="Emballages alimentaires d’époque imprimés pour un décor" loading="lazy" draggable="false"><img src="img/props/15-affiches.webp" alt="Affiches fictives : citation et compétition de skateboard" loading="lazy" draggable="false"><img src="img/props/16-depliants.webp" alt="Présentoir de dépliants et affiches d’un centre jeunesse fictif" loading="lazy" draggable="false"><img src="img/props/17-taxi.webp" alt="Taxi avec publicité de toit et identification « Jersey City » pour une scène" loading="lazy" draggable="false"><img src="img/props/18-menu-restaurant.webp" alt="Menu de brunch « Le Carré Vert » conçu pour un restaurant fictif" loading="lazy" draggable="false"><img src="img/props/19-affiche-bananes.webp" alt="Affiche d’épicerie « Plaisir de bananes »" loading="lazy" draggable="false"><img src="img/props/20-canette-limonata.webp" alt="Canette « Limonata pétillante » : étiquette conçue pour le décor" loading="lazy" draggable="false"><img src="img/props/21-etiquette-vin-rouge.webp" alt="Étiquette de vin « Les montagnes rouge »" loading="lazy" draggable="false"><img src="img/props/22-etiquette-chardonnay.webp" alt="Étiquette de chardonnay illustrée" loading="lazy" draggable="false"><img src="img/props/23-sac-papier.webp" alt="Sac de papier imprimé « Liquor Store »" loading="lazy" draggable="false"><img src="img/props/24-porte-cles.webp" alt="Porte-clés à l’effigie d’une équipe fictive" loading="lazy" draggable="false"><img src="img/props/25-dossiers-productions.webp" alt="Organisation des fichiers : un dossier par production et par accessoire" loading="lazy" draggable="false"><img src="img/props/26-liste-livrables.webp" alt="Liste des livrables d’une semaine de tournage (L’heure bleue) : factures, cartes, permis, étiquettes, chèques" loading="lazy" draggable="false"></div><button type="button" class="carousel-btn prev">‹</button><button type="button" class="carousel-btn next">›</button><div class="carousel-dots"></div><span class="carousel-count"></span></div>
-      <div class="portfolio-copy"><span class="portfolio-type">Design pour la production audiovisuelle</span><h3 data-fr="Cinéma et télévision — accessoires &amp; graphisme de décor" data-en="Film &amp; TV — props &amp; set graphics">Cinéma et télévision — accessoires &amp; graphisme de décor</h3><p data-fr="Graphisme de décor pour plus de 20 productions, dont Bad Blood, Unité 9, Kuessipan et Nadia, Butterfly : enseignes, emballages et étiquettes d’époque, affiches, documents, écrans et interfaces fictives. Collaboration avec les départements artistiques et la production pour que chaque accessoire soit crédible à l’image." data-en="Set graphics for 20+ productions, including Bad Blood, Unité 9, Kuessipan and Nadia, Butterfly: signage, period packaging and labels, posters, documents, screens and fictional interfaces. Worked with art departments and production so every prop reads true on camera.">Graphisme de décor pour plus de 20 productions, dont Bad Blood, Unité 9, Kuessipan et Nadia, Butterfly : enseignes, emballages et étiquettes d’époque, affiches, documents, écrans et interfaces fictives. Collaboration avec les départements artistiques et la production pour que chaque accessoire soit crédible à l’image.</p><div class="portfolio-links"><a href="https://www.imdb.com/name/nm9371635/" target="_blank" rel="noopener" data-fr="Voir mes crédits sur IMDb ↗" data-en="See my credits on IMDb ↗">Voir mes crédits sur IMDb ↗</a></div><div class="portfolio-tags"><span>Design d’interface</span><span>Motion design</span><span>Production TV</span><span>Adobe CC</span></div></div>
-    </article>
-    <article class="portfolio-card reveal">
-      <div class="portfolio-visual carousel" role="group" aria-label="Limpide — captures de l’application"><div class="carousel-track" tabindex="0"><img src="img/limpide/01.webp" alt="Limpide : page d’accueil, « Votre rapport d’imagerie, en mots clairs »" loading="lazy" draggable="false"><img src="img/limpide/02.webp" alt="Limpide : explication en bref d’un rapport fictif d’IRM du genou" loading="lazy" draggable="false"><img src="img/limpide/03.webp" alt="Limpide : les termes médicaux du rapport expliqués simplement" loading="lazy" draggable="false"><img src="img/limpide/04.webp" alt="Limpide : questions à poser au médecin, prêtes à imprimer" loading="lazy" draggable="false"></div><button type="button" class="carousel-btn prev">‹</button><button type="button" class="carousel-btn next">›</button><div class="carousel-dots"></div><span class="carousel-count"></span></div>
-      <div class="portfolio-copy"><span class="portfolio-type" data-fr="UX/UI santé · développement web" data-en="Health UX/UI · web development">UX/UI santé · développement web</span><h3>Limpide — un rapport d’imagerie en mots clairs</h3><p data-fr="Application web qui explique en langage clair les rapports d’imagerie médicale (radiographie, IRM, scan, échographie, mammographie) et prépare les questions à poser au médecin. Sans diagnostic, sans compte, rien n’est envoyé ni conservé. Conçue pour être lisible et accessible, en français et en anglais." data-en="A web app that explains medical imaging reports (X-ray, MRI, CT, ultrasound, mammogram) in plain language and prepares questions for the doctor. No diagnosis, no account, nothing is sent or stored. Designed to be readable and accessible, in French and English.">Application web qui explique en langage clair les rapports d’imagerie médicale (radiographie, IRM, scan, échographie, mammographie) et prépare les questions à poser au médecin. Sans diagnostic, sans compte, rien n’est envoyé ni conservé. Conçue pour être lisible et accessible, en français et en anglais.</p><div class="portfolio-links"><a href="/limpide/" target="_blank" rel="noopener" data-fr="Voir la démo ↗" data-en="See the demo ↗">Voir la démo ↗</a></div><div class="portfolio-tags"><span>UX/UI</span><span>Accessibilité</span><span>PWA</span><span>JavaScript</span><span>FR · EN</span></div></div>
-    </article>
-    <article class="portfolio-card reveal">
-      <div class="portfolio-visual"><img src="img/enquete/qui-doit-se-couvrir.webp" alt="Qui doit se couvrir? — page d’accueil du site de l’enquête Hors-cases : répertoire, compréhension des mots et témoignages" loading="lazy"></div>
-      <div class="portfolio-copy"><span class="portfolio-type" data-fr="Recherche · enquête indépendante · en cours" data-en="Research · independent investigation · in progress">Recherche · enquête indépendante · en cours</span><h3><span data-fr="Qui doit se couvrir? — enquête en cours" data-en="Who has to cover up? — investigation in progress">Qui doit se couvrir? — enquête en cours</span></h3><p data-fr="Enquête indépendante sur les règles vestimentaires des spas du Québec et de l’Ontario, pour rendre l’information accessible à la communauté queer. Collecte des données auprès de plus d’une centaine de lieux, rédaction, et répertoire web bilingue en cours de production." data-en="An independent investigation into the dress codes of spas in Quebec and Ontario, making the information accessible to the queer community. Data gathered from over a hundred venues, writing, and a bilingual web directory in production.">Enquête indépendante sur les règles vestimentaires des spas du Québec et de l’Ontario, pour rendre l’information accessible à la communauté queer. Collecte des données auprès de plus d’une centaine de lieux, rédaction, et répertoire web bilingue en cours de production.</p><div class="portfolio-tags"><span>Recherche</span><span>Collecte de données</span><span>Rédaction</span><span>Site bilingue</span></div></div>
-    </article>
-  </div>
-  <p class="portfolio-note" data-fr="Chaque projet montre une facette différente de mon approche : organiser la production, comprendre les contraintes techniques et contribuer à la création." data-en="Each project highlights a different part of my approach: coordinating production, understanding technical constraints and contributing creatively.">Chaque projet montre une facette différente de mon approche : organiser la production, comprendre les contraintes techniques et contribuer à la création.</p>
-</section>
-
 <!-- FORMATION -->
 <section id="formation">
   <div class="s-header reveal">
@@ -1456,7 +1269,7 @@
 <!-- MOBILE NAV -->
 <nav class="mob-nav">
   <a href="#projets" data-fr="Projets" data-en="Projects">Projets</a>
-  <a href="#expertise"  data-fr="Expert."  data-en="Expert.">Expert.</a>
+  <a href="#ce-que-je-fais"  data-fr="Forces"  data-en="Skills">Forces</a>
   <a href="#parcours"   data-fr="Parcours" data-en="Exp.">Parcours</a>
   <a href="#formation"  data-fr="Format."  data-en="Educ.">Format.</a>
   <a href="#contact"    data-fr="Contact"  data-en="Contact">Contact</a>

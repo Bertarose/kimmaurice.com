@@ -10,7 +10,7 @@
 (function(){
   'use strict';
   var CFG={
-    defaut:'deux',             // fond au premier passage : 'fenetre', 'tele' ou 'deux'
+    defaut:'fenetre',          // fond au premier passage (calme : sans vidéo) : 'fenetre', 'tele' ou 'deux'
     opaciteFenetre:.3,         // luminosité de la fenêtre 3D (0 à 1)
     intensite:1.2,             // amplitude du mouvement de la fenêtre 3D
     opaciteTele:1,             // opacité de la télé (0 à 1)
