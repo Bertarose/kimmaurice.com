@@ -5,14 +5,6 @@
   <meta charset="UTF-8">
    <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Kim Maurice — Coordonnatrice numérique · Chargée de projet numérique · Technologue créative</title>
- <!-- Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-WYM83ME5LK"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-WYM83ME5LK');
-</script>
   
    <meta name="description" content="Kim Maurice — technologue créative, coordonnatrice numérique et chargée de projet numérique à Montréal. Développement web (TypeScript, PWA), UX/UI, e-learning, son et audiovisuel, IA générative; coordination de projets culturels et événementiels. Plus de 25 ans d'expérience.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -526,6 +518,8 @@
     .portfolio-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
     .portfolio-card{background:var(--surface);min-width:0;display:flex;flex-direction:column;transition:background .25s}
     .portfolio-card:hover{background:#12101d}
+    .portfolio-large{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+    @media(max-width:680px){.portfolio-large{display:flex}}
     .portfolio-visual{aspect-ratio:16/10;position:relative;overflow:hidden;background:#111;display:flex;align-items:center;justify-content:center;padding:1.5rem}
     .portfolio-visual::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,62,155,.17),transparent 48%,rgba(59,92,255,.2));pointer-events:none}
     .portfolio-visual img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
@@ -841,6 +835,17 @@
     .exp-num, .pillar-index, .pillar-link, .carousel-count, .visual-code, .visual-bottom, .gallery-tile-label, .gallery-tile-hint,
     .mob-nav a, footer span { font-family:var(--ff-mono); }
   </style>
+  <!-- Aperçu quand on partage le lien -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kimmaurice.com/">
+  <meta property="og:title" content="Kim Maurice — Coordination numérique · Gestion de projet · Technologue créative">
+  <meta property="og:description" content="Technologue créative à Montréal : coordination numérique, gestion de projet, développement web, son et audiovisuel, IA générative. Plus de 25 ans d’expérience.">
+  <meta property="og:image" content="https://kimmaurice.com/img/og-kimmaurice.jpg">
+  <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+  <meta property="og:locale" content="fr_CA"><meta property="og:locale:alternate" content="en_CA">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- Google Analytics : chargé seulement après consentement (Loi 25), voir consentement.js -->
+  <script src="consentement.js" defer></script>
 </head>
 <body>
 
@@ -891,7 +896,7 @@
     <div class="hero-meta">
       <div class="hero-meta-row">
         <span class="hero-meta-dot"></span>
-        <span data-fr="Ouverte aux rôles de coordination numérique, chargée de projet numérique et création technologique" data-en="Open to digital coordination, digital project management and creative technology roles">Ouverte aux rôles de coordination numérique, chargée de projet numérique et création technologique</span>
+        <span data-fr="Ouverte à plusieurs rôles · ce que j’apporte à une équipe : la coordination numérique et la gestion de projet" data-en="Open to many roles · what I bring to a team: digital coordination and project management">Ouverte à plusieurs rôles · ce que j’apporte à une équipe : la coordination numérique et la gestion de projet</span>
       </div>
       <div class="hero-meta-row">
         <span class="hero-meta-dot"></span>
@@ -1384,7 +1389,7 @@
   <p class="portfolio-intro" data-fr="Une sélection de projets qui montre ma façon de travailler : comprendre les besoins, organiser les personnes et les moyens, résoudre les enjeux techniques et livrer des expériences utiles et sensibles." data-en="A selection showing how I work: understand the brief, coordinate people and resources, solve technical challenges and deliver useful, thoughtful experiences.">Une sélection de projets qui montre ma façon de travailler : comprendre les besoins, organiser les personnes et les moyens, résoudre les enjeux techniques et livrer des expériences utiles et sensibles.</p>
   <div class="portfolio-grid">
     <article class="portfolio-card reveal">
-      <div class="portfolio-visual portfolio-icon" role="img" aria-label="MAPP_MTL — festival international de projection mapping"><svg viewBox="0 0 64 64" width="96" height="96" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="10" width="40" height="26" rx="2"/><path d="M12 44h32M28 36v8"/><path d="M52 14l8-4v36l-8-4" opacity=".6"/></svg></div>
+      <div class="portfolio-visual"><img src="img/mapp-webapp.jpg" alt="MAPP_X : la web app officielle du festival sur téléphone" loading="lazy"></div>
       <div class="portfolio-copy"><span class="portfolio-type">Coordination numérique &amp; production de festival</span><h3>MAPP_MTL — festival international de projection mapping</h3><p data-fr="Coordination du minutage et des échéanciers de montage, diffusion et démontage; liens avec artistes, fournisseurs, contractuels et bénévoles. Contribution aux visites de terrain, plans électriques et démarches de permis. Développement d’outils numériques pour les horaires, disponibilités, présences et équipements, ainsi que de la page de dépôt vidéo de MINUTE_MAPP 2026." data-en="Coordinated run-of-show and build, presentation and strike schedules; worked with artists, vendors, contractors and volunteers. Supported site visits, electrical plans and permit processes. Built digital tools for schedules, availability, volunteer attendance and equipment, plus the MINUTE_MAPP 2026 video submission page.">Coordination du minutage et des échéanciers de montage, diffusion et démontage; liens avec artistes, fournisseurs, contractuels et bénévoles. Contribution aux visites de terrain, plans électriques et démarches de permis. Développement d’outils numériques pour les horaires, disponibilités, présences et équipements, ainsi que de la page de dépôt vidéo de MINUTE_MAPP 2026.</p><div class="portfolio-tags"><span>Production</span><span>Artistes &amp; équipes</span><span>Web app</span><span>TypeScript</span><span>Google Apps Script</span></div></div>
     </article>
     <article class="portfolio-card reveal">
@@ -1398,6 +1403,10 @@
     <article class="portfolio-card reveal">
       <div class="portfolio-visual portfolio-icon" role="img" aria-label="URA — Kimura Byol"><svg viewBox="0 0 64 64" width="96" height="96" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="14" width="48" height="36" rx="2"/><path d="M20 14v36M32 14v36M44 14v36"/><path d="M16 14v20h8V14M28 14v20h8V14M40 14v20h8V14" fill="currentColor" opacity=".5"/></svg></div>
       <div class="portfolio-copy"><span class="portfolio-type">Collaboration artistique</span><h3>URA — Kimura Byol</h3><p data-fr="Composition musicale pour le projet de l’artiste Kimura Byol : pièces pour piano et textures ambient réalisées avec synthétiseurs, machines anciennes et instruments vintage. Le projet a fait l’objet de deux présentations au Centre PHI." data-en="Original music composed for artist Kimura Byol: piano pieces and ambient textures created with synthesizers, vintage machines and instruments. The project was presented twice at Centre PHI.">Composition musicale pour le projet de l’artiste Kimura Byol : pièces pour piano et textures ambient réalisées avec synthétiseurs, machines anciennes et instruments vintage. Le projet a fait l’objet de deux présentations au Centre PHI.</p><div class="portfolio-tags"><span>Composition</span><span>Design sonore</span><span>Performance</span><span>Collaboration</span></div></div>
+    </article>
+    <article class="portfolio-card portfolio-large reveal">
+      <div class="portfolio-visual portfolio-icon" role="img" aria-label="Hors Champ TV — télé d’archives interactive"><svg viewBox="0 0 64 64" width="96" height="96" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="14" width="44" height="34" rx="4"/><rect x="11" y="19" width="34" height="24" rx="2" opacity=".6"/><path d="M22 14l-6-8M34 14l6-8"/><rect x="52" y="22" width="8" height="16" rx="2"/><path d="M56 26v2M56 32h.01"/></svg></div>
+      <div class="portfolio-copy"><span class="portfolio-type" data-fr="Œuvre interactive · création &amp; développement" data-en="Interactive artwork · concept &amp; development">Œuvre interactive · création &amp; développement</span><h3>Hors Champ TV</h3><p data-fr="Une télé qui mixe en direct des films d’archives du domaine public (collection Prelinger, Internet Archive) sur deux platines. On la contrôle avec son téléphone en scannant un code QR, sans application. Les visiteurs partagent une même chaîne en direct, les images réagissent au son, et un filtre écarte les contenus violents. Conçue et programmée de A à Z." data-en="A TV that mixes public-domain archive films (Prelinger collection, Internet Archive) live on two decks. You control it with your phone by scanning a QR code, no app needed. Visitors share one live channel, the images react to sound, and a filter keeps violent content out. Designed and coded from start to finish.">Une télé qui mixe en direct des films d’archives du domaine public (collection Prelinger, Internet Archive) sur deux platines. On la contrôle avec son téléphone en scannant un code QR, sans application. Les visiteurs partagent une même chaîne en direct, les images réagissent au son, et un filtre écarte les contenus violents. Conçue et programmée de A à Z.</p><div class="portfolio-links"><a href="#tv" data-salle data-fr="Allumer la télé ▶" data-en="Turn on the TV ▶">Allumer la télé ▶</a></div><div class="portfolio-tags"><span>WebRTC (PeerJS)</span><span>Web Audio API</span><span>Code QR</span><span>Archives</span><span>Interaction</span></div></div>
     </article>
     <article class="portfolio-card reveal">
       <div class="portfolio-visual portfolio-icon" role="img" aria-label="Technologia Formation — expériences d’apprentissage"><svg viewBox="0 0 64 64" width="96" height="96" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="12" width="52" height="34" rx="2"/><path d="M26 22l14 7-14 7z"/><path d="M20 54h24M32 46v8"/></svg></div>
@@ -1419,7 +1428,7 @@
   </div>
   <div class="client-group reveal">
     <ul>
-      <li data-fr="DEC — Technique multimédia" data-en="DEC — Multimedia Technology">DEC — Technique multimédia</li>
+      <li data-fr="AEC — Multimédia" data-en="AEC (college certificate) — Multimedia">AEC — Multimédia</li>
       <li data-fr="DEC — Informatique de gestion" data-en="DEC — Management Computing">DEC — Informatique de gestion</li>
       <li data-fr="DEC — Sciences humaines" data-en="DEC — Human Sciences">DEC — Sciences humaines</li>
     </ul>
@@ -1436,9 +1445,9 @@
     <p class="contact-tag" data-fr="Travaillons ensemble" data-en="Let's work together">Travaillons ensemble</p>
     <h2 class="contact-headline" data-fr="On se parle ?" data-en="Let's talk?">On se parle ?</h2>
     <p class="contact-sub"
-       data-fr="Disponible comme coordonnatrice numérique ou chargée de projet numérique, au sein d’équipes où la technique, la production et la création se rencontrent."
-       data-en="Available as a digital coordinator or digital project manager, on teams where technology, production and creative work meet.">
-      Disponible comme coordonnatrice numérique ou chargée de projet numérique, au sein d’équipes où la technique, la production et la création se rencontrent.
+       data-fr="Ouverte à plusieurs rôles. Ce que je veux apporter à une équipe : mes connaissances en coordination numérique et en gestion de projet, là où la technique, la production et la création se rencontrent."
+       data-en="Open to many roles. What I want to bring to a team: my skills in digital coordination and project management, where technology, production and creative work meet.">
+      Ouverte à plusieurs rôles. Ce que je veux apporter à une équipe : mes connaissances en coordination numérique et en gestion de projet, là où la technique, la production et la création se rencontrent.
     </p>
   </div>
   <div class="contact-right">
@@ -1454,6 +1463,9 @@
   <div style="display:flex; gap:1.5rem; align-items:center;">
     <a href="https://linkedin.com/in/kimmaurice" target="_blank" style="font-size:.75rem; color:#777; letter-spacing:.03em; transition:color .2s;" onmouseover="this.style.color='#f5f5f5'" onmouseout="this.style.color='#777'">LinkedIn</a>
     <a href="https://www.imdb.com/name/nm9371635/" target="_blank" style="font-size:.75rem; color:#777; letter-spacing:.03em; transition:color .2s;" onmouseover="this.style.color='#f5f5f5'" onmouseout="this.style.color='#777'">IMDb</a>
+    <a href="https://github.com/Bertarose" target="_blank" rel="noopener" style="font-size:.75rem; color:#777; letter-spacing:.03em; transition:color .2s;" onmouseover="this.style.color='#f5f5f5'" onmouseout="this.style.color='#777'">GitHub</a>
+    <a href="https://www.instagram.com/salut_berta_rose/" target="_blank" rel="noopener" style="font-size:.75rem; color:#777; letter-spacing:.03em; transition:color .2s;" onmouseover="this.style.color='#f5f5f5'" onmouseout="this.style.color='#777'">Instagram</a>
+    <a href="#" data-consentement data-fr="Témoins" data-en="Cookies" style="font-size:.75rem; color:#777; letter-spacing:.03em;">Témoins</a>
   </div>
   <span data-fr="Technologue créative" data-en="Creative Technologist">Technologue créative</span>
 </footer>
