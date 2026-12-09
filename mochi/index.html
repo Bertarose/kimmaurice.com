@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <title>Mochi</title>
+  <style>
+    html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: radial-gradient(circle at 50% 42%, #1a1626 0%, #0a0911 60%, #050409 100%); font-family: system-ui, sans-serif; color: #f2f1f6; }
+    #canvas-container { position: fixed; inset: 0; touch-action: none; cursor: grab; }
+    #canvas-container:active { cursor: grabbing; }
+    .aide { position: fixed; left: 50%; bottom: 14px; transform: translateX(-50%); font-size: 12px; letter-spacing: .04em; opacity: .7; pointer-events: none; white-space: nowrap; transition: opacity .6s; }
+    .aide.cache { opacity: 0; }
+    #son { position: fixed; top: 10px; left: 10px; z-index: 2; background: rgba(255,255,255,.08); color: inherit; border: 1px solid rgba(255,255,255,.2); border-radius: 999px; padding: 6px 12px; font: 600 11px/1 system-ui, sans-serif; letter-spacing: .06em; text-transform: uppercase; cursor: pointer; }
+    #son:focus-visible { outline: 2px solid #c9ff3d; outline-offset: 2px; }
+  </style>
+  <script type="module" crossorigin src="./assets/mochi-CzLUKYYC.js"></script>
+</head>
+<body>
+  <div id="canvas-container" aria-label="Mochi, une petite créature à flatter"></div>
+  <button id="son" type="button" aria-pressed="false">Son : oui</button>
+  <div class="aide" id="aide">Flatte Mochi en glissant · clique pour un boop</div>
+  <script>
+    (function () {
+      var en = new URLSearchParams(location.search).get('lang') === 'en';
+      var T = en ? { aide: 'Pet Mochi by dragging · click for a boop', on: 'Sound: on', off: 'Sound: off' }
+                 : { aide: 'Flatte Mochi en glissant · clique pour un boop', on: 'Son : oui', off: 'Son : non' };
+      document.documentElement.lang = en ? 'en' : 'fr';
+      var aide = document.getElementById('aide'), son = document.getElementById('son');
+      aide.textContent = T.aide;
+      function maj() { var m = window.mochiSounds && window.mochiSounds.isMuted(); son.textContent = m ? T.off : T.on; son.setAttribute('aria-pressed', m ? 'true' : 'false'); }
+      son.addEventListener('pointerdown', function (e) { e.stopPropagation(); });
+      son.addEventListener('pointerup', function (e) { e.stopPropagation(); });
+      son.addEventListener('click', function () { if (!window.mochiSounds) return; window.mochiSounds.unlock(); window.mochiSounds.setMuted(!window.mochiSounds.isMuted()); maj(); });
+      var t = setInterval(function () { if (window.mochiSounds) { maj(); clearInterval(t); } }, 100);
+      setTimeout(function () { aide.classList.add('cache'); }, 7000);
+    })();
+  </script>
+</body>
+</html>
