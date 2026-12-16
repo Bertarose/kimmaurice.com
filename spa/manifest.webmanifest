@@ -1,0 +1,20 @@
+{
+  "id": "/spa/",
+  "name": "Qui doit se couvrir? · Hors-cases",
+  "short_name": "Hors-cases",
+  "description": "Les règles vestimentaires des spas, lieu par lieu.",
+  "lang": "fr-CA",
+  "dir": "ltr",
+  "start_url": "/spa/",
+  "scope": "/spa/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#111111",
+  "categories": ["lifestyle", "travel"],
+  "icons": [
+    { "src": "/spa/img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/spa/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/spa/img/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/spa/img/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
