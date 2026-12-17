@@ -1,10 +1,10 @@
 // Hors-cases : service worker de l'app (PWA).
 // Pages : réseau d'abord, copie gardée pour le mode hors ligne. Les pages sont chiffrées, la copie ne révèle rien.
 // Images et scripts : copie servie tout de suite, mise à jour en arrière-plan.
-var VERSION = '2026-12-16';
+var VERSION = '2026-12-17';
 var CACHE = 'hors-cases-' + VERSION;
 var BASE = new URL('./', self.location).pathname; // /spa/
-var PRECACHE = ['pwa.js', 'manifest.webmanifest', 'en/manifest.webmanifest', 'img/favicon.svg', 'img/favicon-32.png',
+var PRECACHE = ['pwa.js', 'tactile.js', 'manifest.webmanifest', 'en/manifest.webmanifest', 'img/favicon.svg', 'img/favicon-32.png',
   'img/apple-touch-icon.png', 'img/icon-192.png', 'img/icon-512.png', 'img/icon-maskable-192.png', 'img/icon-maskable-512.png'];
 
 self.addEventListener('install', function (e) {
